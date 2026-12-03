@@ -59,6 +59,19 @@ app.post('/api/musica', (req, res) =>{
     res.status(201).json(novaMusica);
 })
 
+app.delete('/api/musica/:id', (req, res) => {
+
+    const id = Number(req.params.id);
+
+    const index = dadomusicas.findIndex(m => m.id === id);
+    if (index === -1) {
+        return res.status(404).send(`Item ${id} não encontrado.`)
+    }
+
+    dadomusicas.splice(index, 1);
+    save();
+    res.send(`Item ${req.params.id} removido com sucesso.`);
+})
 app.listen(PORT, () => {
     console.log(`servidor a rodar http://localhost:${PORT}`)
 })

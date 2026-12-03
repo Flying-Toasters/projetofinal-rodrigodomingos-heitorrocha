@@ -1,9 +1,10 @@
 import { useState } from "react";
 
-function Musica({ nomeartista, nomemusica, genero, duracao }) {
+function Musica({ id, nomeartista, nomemusica, genero, duracao, onDelete }) {
     return (
         <li>
             <b>{nomeartista} - {nomemusica}</b> — {genero}, {duracao}
+            <button onClick={() => onDelete(id)}>Apagar</button>
         </li>
     );
 }
