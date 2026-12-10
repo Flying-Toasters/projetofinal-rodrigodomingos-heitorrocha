@@ -20,3 +20,9 @@ Features:
 Feature A:<br />
 Uma função que possibilita a adição de itens novos e customizáveis na lista de músicas, a validar o nome de música, nome de artista, género e tempo de duração.<br />
 Confirmando que todos os campos estão preenchidos, o programa salva a música nova e coloca ela no ficheiro musicas.json.<br />
+
+<br />
+Feature B:<br />
+Função para apagar itens existentes na lista de música. O item é procurado no ficheiro musicas.json e apagado; nem refresh na página, nem reiniciar o servidor recupera itens apagados. <br />
+Se o item não for encontrado por seu id, não é apagado.<br />
+Também é adicionado uma barra de pesquisa que filtra pelo nome de música ou artista.
